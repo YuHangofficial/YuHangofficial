@@ -1,45 +1,52 @@
 # Hi, I'm Yuhang Lu 👋
 
-I'm an undergraduate studying Electronic Science and Technology at Beijing University of Posts and Telecommunications (BUPT).
+**AI Systems · Edge AI · Hardware–Software Co-design**
 
-I'm interested in the intersection of artificial intelligence, computer systems, and hardware. I enjoy understanding how things work beneath the surface and turning ideas into working systems.
+I'm an undergraduate in Electronic Science and Technology at Beijing University of Posts and Telecommunications (BUPT), Class of 2029.
 
-## 🎓 About Me
+I'm interested in making AI systems faster and more efficient, from accelerator kernels and inference runtimes to resource-constrained devices. My current focus is efficient inference for physical AI and understanding the interaction between algorithms, systems, and hardware.
 
-- Undergraduate at BUPT, Class of 2029.
-- Former AI Infrastructure Intern at Huawei, working on operator development and performance optimization for Ascend accelerators.
-- Open-source contributor working on efficient inference for embodied AI models.
-- Exploring AI agents, personal context systems, and multi-agent orchestration.
+## Selected Engineering Work
 
-## 🔬 Technical Interests
+### [PhyAI](https://github.com/mingti-org/phyai) — Physical AI inference
 
-- **AI Infrastructure:** Operator optimization, inference acceleration, and runtime systems.
-- **Computer Systems:** Parallel computing, GPU programming, scheduling, and performance engineering.
-- **Embodied AI:** Vision-Language-Action models and efficient on-device inference.
-- **AI Agents:** Long-term context, agent evaluation, and multi-agent collaboration.
-- **Embedded Systems:** Hardware-software integration and edge computing.
+Open-source contributor working on low-latency Vision-Language-Action (VLA) inference.
 
-## 🚀 What I'm Building
+| Merged contribution | Result |
+| :--- | :--- |
+| [#72 — LingBot V2 integration](https://github.com/mingti-org/phyai/pull/72) | Shared operator dispatch, fused MoE execution, and precision-preserving runtime integration |
+| [#93 — Wavefront scheduling](https://github.com/mingti-org/phyai/pull/93) | **7.405%** mean reduction in window-level p50 latency on NVIDIA Thor |
+| [#110 — Action KV optimization & fused RoPE](https://github.com/mingti-org/phyai/pull/110) | **13.69–14.24%** p50 latency reduction on NVIDIA Thor |
+| [#111 — State KV workspace reuse](https://github.com/mingti-org/phyai/pull/111) | **3.47–3.74%** p50 latency reduction on NVIDIA Thor |
 
-- **PhyAI** — Contributing to inference optimization and execution scheduling for embodied AI models.
-- **Personal Context** — Exploring how long-term context affects the quality of AI agent task execution.
-- **Navis** — Building a unified interface for orchestrating multiple AI coding agents.
+The latency figures are from separate, model-specific benchmarks documented in the linked PRs; they are not additive. All three performance PRs report byte-for-byte output parity in their correctness tests.
 
-## 🛠️ Technologies
+### Huawei — AI Infrastructure Intern
 
-C/C++ · Python · Linux · CUDA · Ascend C · PyTorch · Git
+Worked on Ascend accelerator operator development and performance optimization, including convolution, depthwise convolution, and softmax kernels. Gained hands-on experience with Ascend C, CANN, and accelerator memory and execution models.
 
-## 🌍 Beyond Technology
+### [STM32 TinyML](https://github.com/YuHangofficial/stm32f103-tinyml) — Microcontroller inference
 
-I'm also curious about mathematics, physics, history, philosophy, and the broader relationship between technology and human society.
+Deployed an integer neural network to an ARM Cortex-M3 (STM32F103C8T6) for handwritten digit recognition.
 
-I believe engineering is not only about building better systems, but also about developing a deeper understanding of the world.
+**94.17% accuracy · 2.03 ms inference at 8 MHz · 5,664-byte firmware**
 
-## 🤝 Let's Connect
+## Current Focus
 
-Always open to interesting conversations, technical discussions, open-source collaborations, and new ideas.
-neronvang\@gmail.com
+- **AI infrastructure:** High-performance kernels, memory hierarchy, inference runtimes, and performance engineering.
+- **Physical AI:** VLA model acceleration, heterogeneous hardware, and deployment on NVIDIA Jetson Orin and Thor.
+- **Hardware–software co-design:** Embedded systems, edge computing, and connecting software abstractions to physical hardware.
 
----
+## Technical Toolkit
 
-*Stay curious. Think independently. Build things that matter.*
+**Languages:** C/C++, Python, Shell  
+**AI systems:** CUDA, Triton, Ascend C, CANN, PyTorch  
+**Platforms:** Linux, NVIDIA Jetson, Ascend, STM32 / ARM Cortex-M
+
+## Beyond Engineering
+
+I'm curious about mathematics, physics, philosophy, and the broader relationship between technology and society.
+
+I'm open to technical discussions and open-source collaboration.
+
+**Contact:** [neronvang@gmail.com](mailto:neronvang@gmail.com)
