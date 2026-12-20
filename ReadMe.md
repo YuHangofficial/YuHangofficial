@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yuhang Lu 👋
+# Hi, I'm Yuhang Lu (陆泽宣) 👋
 
 ### Building efficient AI systems, from silicon to intelligence.
 
